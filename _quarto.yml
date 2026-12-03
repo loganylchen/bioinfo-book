@@ -111,6 +111,7 @@ book:
     - chapters/papers/paper-accc2cd5c2869e86.qmd
     - chapters/papers/paper-e8f955d602c0d4c7.qmd
     - chapters/papers/paper-49ad0c2bf3f261e3.qmd
+    - chapters/papers/paper-389be31a3f0d56eb.qmd
   - rights.qmd
 execute:
   enabled: false
