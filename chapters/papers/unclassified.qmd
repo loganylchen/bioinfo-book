@@ -4,5 +4,9 @@
 
 - [AI 能认出这是什么细胞，为什么还不能预测它会怎样？](paper-accc2cd5c2869e86.qmd)
 - [IsoAtlas：新转录本又被找到了，究竟对上了哪里？](paper-e8f955d602c0d4c7.qmd)
+- [同一条 mRNA 的两端，怎样一起影响翻译读数？](paper-5df71de770a3a378.qmd)
+- [都叫 DAM，就真的是同一种细胞状态吗？](paper-7464f5647971fecb.qmd)
+- [RNA 没多多少，为什么肿瘤细胞能合成更多脂肪？](paper-ad1d57abcfc2d624.qmd)
 - [视网膜长读长图谱：从基因计数到转录本证据](paper-49ad0c2bf3f261e3.qmd)
 - [肺癌细胞真的离不开哪条 RNA？读懂 Symphony 的筛选证据](paper-389be31a3f0d56eb.qmd)
+- [一份 Ribo-seq 数据，为什么有人找到几百段翻译，有人找到几万段？](paper-0a38505665a57d5b.qmd)
