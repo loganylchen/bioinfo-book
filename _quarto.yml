@@ -109,7 +109,9 @@ book:
     chapters:
     - chapters/papers/unclassified.qmd
     - chapters/papers/paper-accc2cd5c2869e86.qmd
+    - chapters/papers/paper-4d980d016d2da21e.qmd
     - chapters/papers/paper-a3283276fdef24c5.qmd
+    - chapters/papers/paper-9ac32e99fa8c4fb5.qmd
     - chapters/papers/paper-e8f955d602c0d4c7.qmd
     - chapters/papers/paper-5df71de770a3a378.qmd
     - chapters/papers/paper-7464f5647971fecb.qmd
@@ -118,6 +120,7 @@ book:
     - chapters/papers/paper-49ad0c2bf3f261e3.qmd
     - chapters/papers/paper-389be31a3f0d56eb.qmd
     - chapters/papers/paper-0a38505665a57d5b.qmd
+    - chapters/papers/paper-ab97c6e01786b685.qmd
   - rights.qmd
 execute:
   enabled: false
