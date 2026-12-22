@@ -123,7 +123,15 @@ def catalog(vault, sections):
             if restricted:
                 title = decision.get('title') or meta.get('paper_title') or doi or '文献记录'
             meta = {**meta, 'title':plain_title(title), '_citation_only':True}
-            body = '这条记录收录原论文的书目信息，不转载研读笔记及图版。' if part!='inbox' else '这篇文献已收录，主题归类待整理。'
+            # A book-side reading is independent of the private note and its assets.
+            reading = ROOT/'publishing/readings'/(slug+'.md')
+            if reading.is_file():
+                body = reading.read_text(encoding='utf-8').strip()
+                if not body.startswith('## ') or '![' in body or '](' in body or '[[' in body:
+                    raise ValueError(f'Expected a text reading with a section heading in {slug}')
+            else:
+                meta['_needs_reading'] = True
+                body = '这条记录收录原论文的书目信息，不转载研读笔记及图版。' if part!='inbox' else '这篇文献已收录，主题归类待整理。'
         if UNSAFE.search(body):
             raise ValueError('Publication guard stopped a note; inspect the source privately')
         slugs.add(slug)
@@ -257,9 +265,14 @@ def export(vault, destination):
     (destination/'_quarto.yml').write_text(yaml.safe_dump(config,allow_unicode=True,sort_keys=False),encoding='utf-8')
     print(f'Publication: {len(entries)} chapters; {count} referenced images.')
     pending = sum(row[0]=='inbox' for row in entries)
+    missing = [row[-1].as_posix() for row in entries if row[3].get('_needs_reading')]
+    print(f'Bibliographic entries without readings: {len(missing)}.')
     print(f'New literature awaiting classification: {pending}.')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+            print(f'待补解读 {len(missing)} 篇。',file=summary)
+            for target in missing:
+                print(f'- `{target}`',file=summary)
             print(f'待归类文献：{pending} 篇。',file=summary)
 
 
