@@ -110,18 +110,41 @@ book:
     - chapters/papers/unclassified.qmd
     - chapters/papers/paper-accc2cd5c2869e86.qmd
     - chapters/papers/paper-4d980d016d2da21e.qmd
+    - chapters/papers/paper-0dc46aee88c884d2.qmd
     - chapters/papers/paper-a3283276fdef24c5.qmd
+    - chapters/papers/paper-7e69e260bda6d17d.qmd
+    - chapters/papers/paper-9a1cb6e2ee67db7f.qmd
+    - chapters/papers/paper-0b4dd7669f28f391.qmd
+    - chapters/papers/paper-5ee1de5b61f4f173.qmd
+    - chapters/papers/paper-022bb9efe68d1fea.qmd
+    - chapters/papers/paper-aaec28d3be65f742.qmd
+    - chapters/papers/paper-e780aaac8450416d.qmd
     - chapters/papers/paper-9ac32e99fa8c4fb5.qmd
     - chapters/papers/paper-d5fdd174341437f0.qmd
+    - chapters/papers/paper-ff278071e060748f.qmd
     - chapters/papers/paper-e8f955d602c0d4c7.qmd
+    - chapters/papers/paper-77c7e218594c7391.qmd
+    - chapters/papers/paper-de828e0393aa0fd2.qmd
     - chapters/papers/paper-5df71de770a3a378.qmd
+    - chapters/papers/paper-02ad2d8e86e61042.qmd
     - chapters/papers/paper-7464f5647971fecb.qmd
     - chapters/papers/paper-030d7306bc28e98d.qmd
+    - chapters/papers/paper-152767253856da84.qmd
     - chapters/papers/paper-ad1d57abcfc2d624.qmd
     - chapters/papers/paper-49ad0c2bf3f261e3.qmd
+    - chapters/papers/paper-c86c7d9732d75c01.qmd
+    - chapters/papers/paper-962dba163be66358.qmd
+    - chapters/papers/paper-057a610f5041d40b.qmd
+    - chapters/papers/paper-9e36077efd06e419.qmd
     - chapters/papers/paper-4c1667b584c205f9.qmd
+    - chapters/papers/paper-e1f78ac98ab6113e.qmd
+    - chapters/papers/paper-2410165836ec929d.qmd
+    - chapters/papers/paper-c368f341aabf67e1.qmd
     - chapters/papers/paper-389be31a3f0d56eb.qmd
+    - chapters/papers/paper-5cb080cdb602f573.qmd
     - chapters/papers/paper-0a38505665a57d5b.qmd
+    - chapters/papers/paper-40d766b27fdb88c2.qmd
+    - chapters/papers/paper-bdd4698ba593116a.qmd
     - chapters/papers/paper-ab97c6e01786b685.qmd
   - rights.qmd
 execute:
